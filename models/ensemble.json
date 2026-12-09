@@ -1,0 +1,85 @@
+{
+  "version": "v5",
+  "members": [
+    {
+      "name": "DE",
+      "family": "DE",
+      "weight": 1.0,
+      "file": "DE.pt",
+      "spec": "DE_spec.json",
+      "norms": "DE_norms.npz"
+    },
+    {
+      "name": "LI+ema",
+      "family": "LI",
+      "weight": 1.0,
+      "file": "LI_ema.pt",
+      "spec": "LI_ema_spec.json",
+      "norms": "LI_ema_norms.npz"
+    },
+    {
+      "name": "LI",
+      "family": "LI",
+      "weight": 1.0,
+      "file": "LI.pt",
+      "spec": "LI_spec.json",
+      "norms": "LI_norms.npz"
+    },
+    {
+      "name": "RX+ema",
+      "family": "RX",
+      "weight": 1.0,
+      "file": "RX_ema.pt",
+      "spec": "RX_ema_spec.json",
+      "norms": "RX_ema_norms.npz"
+    },
+    {
+      "name": "RX",
+      "family": "RX",
+      "weight": 1.0,
+      "file": "RX.pt",
+      "spec": "RX_spec.json",
+      "norms": "RX_norms.npz"
+    },
+    {
+      "name": "U0+cold",
+      "family": "U0",
+      "weight": 1.0,
+      "file": "U0_cold.pt",
+      "spec": "U0_cold_spec.json",
+      "norms": "U0_cold_norms.npz"
+    },
+    {
+      "name": "U0+ema",
+      "family": "U0",
+      "weight": 1.0,
+      "file": "U0_ema.pt",
+      "spec": "U0_ema_spec.json",
+      "norms": "U0_ema_norms.npz"
+    },
+    {
+      "name": "U0+hr",
+      "family": "U0",
+      "weight": 1.0,
+      "file": "U0_hr.pt",
+      "spec": "U0_hr_spec.json",
+      "norms": "U0_hr_norms.npz"
+    },
+    {
+      "name": "U0",
+      "family": "U0",
+      "weight": 1.0,
+      "file": "U0.pt",
+      "spec": "U0_spec.json",
+      "norms": "U0_norms.npz"
+    }
+  ],
+  "family_weights": {
+    "U0": 0.45,
+    "RX": 0.18333333333333335,
+    "LI": 0.18333333333333335,
+    "DE": 0.18333333333333335
+  },
+  "lambda": 0.25,
+  "bias_file": "sesgo.npz"
+}

@@ -2,6 +2,7 @@
 data/*
 !data/README.md
 *.npz
+!models/*.npz
 *.csv
 
 # Caché del GFS y salidas del producto
@@ -18,3 +19,11 @@ venv/
 # Claves y entorno
 .env
 kaggle.json
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml

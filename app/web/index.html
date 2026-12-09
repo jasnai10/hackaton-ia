@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0F6E56">
+<title>Rancha Alerta 3 km</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="map" aria-label="Mapa de 3 km del Callejón de Huaylas"></div>
+
+<header id="barra">
+  <div class="marca"><span class="logo">🥔</span><div><b>Rancha Alerta</b><small>3 km · Callejón de Huaylas</small></div></div>
+  <div class="ubic">
+    <select id="lugar" aria-label="Elige tu chacra"><option value="">Toca el mapa o elige…</option></select>
+    <button id="gps" class="icono" title="Usar mi ubicación" aria-label="Usar mi ubicación">◎</button>
+  </div>
+</header>
+
+<div id="controles">
+  <div class="chips" role="group" aria-label="Capa del mapa">
+    <button data-capa="rancha" class="on">Rancha</button>
+    <button data-capa="T">Temp.</button>
+    <button data-capa="RH">Humedad</button>
+    <button data-capa="viento">Viento</button>
+  </div>
+  <div class="seg" role="group" aria-label="Fuente">
+    <button data-fuente="modelo" class="on">Modelo 3 km</button>
+    <button data-fuente="gfs">GFS 27 km</button>
+    <button data-fuente="dif">Diferencia</button>
+  </div>
+  <div class="hora"><input id="k" type="range" min="0" max="71" value="0" aria-label="Hora del pronóstico"><span id="hora">—</span></div>
+</div>
+
+<div id="leyenda" class="oculto"><div id="ley-tit"></div><img id="ley-img" alt=""><div class="ley-val"><span id="ley-min"></span><span id="ley-max"></span></div></div>
+
+<aside id="panel" class="plegado">
+  <button id="asa" aria-label="Expandir o plegar el panel"><span></span></button>
+  <div id="aviso" class="oculto"></div>
+  <div id="vacio"><b>Toca tu chacra en el mapa</b><p>o elígela arriba. Te diremos si vienen días favorables para la rancha y las mejores horas para aplicar.</p></div>
+  <div id="contenido" class="oculto">
+    <div id="alerta"><b id="cabecera"></b><p id="mensaje"></p></div>
+    <p class="nota">Antes de aplicar, revisa la etiqueta del fungicida, el viento real y tu cultivo. La app apoya la decisión, no la reemplaza.</p>
+    <h3>Condiciones para la rancha</h3>
+    <div id="dias"></div>
+    <h3>Ventanas para aplicar</h3>
+    <ul id="ventanas"></ul>
+    <p id="sinlluvia" class="nota oculto">Sin dato de lluvia: las ventanas no la consideran.</p>
+    <div id="conf"></div>
+    <details>
+      <summary>Tu chacra: modelo 3 km vs GFS 27 km</summary>
+      <table class="tabla" id="comp"></table>
+      <p class="nota">Próximas 24 h en tu celda. El GFS da casi el mismo valor a todo el valle; el modelo distingue la ladera.</p>
+    </details>
+    <details>
+      <summary>Hora por hora</summary>
+      <div class="scroll"><table class="tabla" id="horas"></table></div>
+    </details>
+    <details>
+      <summary>Cómo funciona</summary>
+      <p class="nota">El GFS global de Open-Meteo (27 km) entra a nuestro modelo de la Hackathon IA PUCP 2026: un ensamble de redes (U-Net, U-Net con expertos, DeepESD y LIIF) que lo baja a celdas de 3 km. Con esa humedad, temperatura y viento se calculan las condiciones para la rancha (criterios Hutton adaptados a la altura) y las ventanas para aplicar (viento 3–10 km/h, sin lluvia del GFS). Es un indicador meteorológico, no un diagnóstico.</p>
+      <p class="nota" id="version"></p>
+    </details>
+  </div>
+  <div class="modo">
+    <label><input type="checkbox" id="demo"> Demo con datos 2024</label>
+    <input type="date" id="fecha" value="2024-03-05" min="2024-02-20" max="2024-08-01" disabled>
+  </div>
+</aside>
+
+<div id="toast" class="oculto" role="status"></div>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
