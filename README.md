@@ -14,7 +14,7 @@ Todo sale de **nuestro modelo de la competencia**: el pronóstico global GFS (27
 
 | 🎥 Video pitch | 👥 Integrantes |
 |---|---|
-| **[pegar link del video]** | [Nombre 1] · [Nombre 2] · [Nombre 3] · [Nombre 4] |
+| **[pegar link del video]** | Paul Munayco, Jair Aguilera, Piero Oropeza, Nilton Condori |
 
 | Celular: mapa + resumen | Celular: detalle | PC: global 27 km vs modelo 3 km |
 |---|---|---|
