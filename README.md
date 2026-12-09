@@ -76,7 +76,6 @@ Son **250 redes en la submission final**: 100 de la familia U-Net y 50 de cada u
 | Submission | Leaderboard público |
 |---|---|
 | **Final: v5** (250 redes + corrección de sesgo) | **0.50733** |
-| Modelo de la app (9 redes de `models/`) | [completar] |
 | Recorrido: v3 · v4.1 · mezcla v3+v4 · mezcla con sesgo | 0.50464 · 0.50276 · 0.50567 · 0.50828 |
 
 ### Notebook reproducible: `train/submission_notebook.ipynb`
